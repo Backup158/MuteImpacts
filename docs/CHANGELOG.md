@@ -1,3 +1,8 @@
+# 1.12.0 - 2026-09-13
+## Added
+- Muted Sounds
+    - Miscellaneous - Crit Indicator [*]
+
 # 1.11.0 - 2026-09-01
 ## Added
 - Warnings enabled options
