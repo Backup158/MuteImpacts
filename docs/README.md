@@ -33,6 +33,14 @@ Most sounds are silenced by default, and can be unsilenced in the Mod Options. S
 ## Shock Maul Swing Effects
 - Arbites Shock Maul Electric Swing on Miss
 - Arbites Shock Maul Shocking Hit
+## Conventional Explosives
+- Frag (Frag grenade blitzes, Rumbler, Flamer death explosion) [*]
+- Ogryn Frag Bomb [*]
+- Barrel (and Warp/Plasma Overload) [*]
+- Flame Barrel [*]
+- Explosive Reverb [*]
+- Explosive Reverb (Small) [*]
+- Explosive Reverb (Huge) [*]
 ## NPC UI
 - Entering NPC menu
 - Hadron trait edits

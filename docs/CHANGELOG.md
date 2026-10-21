@@ -1,6 +1,15 @@
-# ?
+# 1.13.0 - 2026-10-20
+## Added
+- Explosions category
+    - Frag [*]
+    - Frag Ogryn [*]
+    - Barrel (and overload) [*]
+    - Flame barrel [*]
+    - Explosive reverb [*]
+    - Explosive reverb (small) [*]
+    - Explosive reverb (huge) [*]
 ## Developer
-- Removed version logging
+- Removed manual version logging
     - DMF does this natively now
     - The only purpose was to make sure users had this mod updated, and if the DMF logging is not in the log, I think it's safe to assume they just need to update everything
     - Makes it less tedious to maintain multiple version numbers
