@@ -331,13 +331,21 @@ local chain_weapon_family_names = {
 	chain_axe = Localize("loc_weapon_family_chainaxe_p1_m1"),
 }
 local event_patterns = {
-	rev = "Rev Up",
-	sticky = "Revved Sticky",
-	passive = "Idle Purr",
+	rev = {
+		en = "Rev Up",
+	},
+	sticky = {
+		en = "Revved Sticky",
+	},
+	passive = { 
+		en = "Idle Purr",
+	},
 }
 for weapon, family_name in pairs(chain_weapon_family_names) do
-	for event, event_loc in pairs(event_patterns) do
-		localizations[weapon.."_"..event] = family_name.." "..event_loc
+	for event, event_loc_table in pairs(event_patterns) do
+		for loc_id, loc_value in pairs(event_loc_table) do
+			localizations[weapon.."_"..event][loc_id] = family_name.." "..loc_value
+		end
 	end
 end
 
