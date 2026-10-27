@@ -343,6 +343,7 @@ local event_patterns = {
 }
 for weapon, family_name in pairs(chain_weapon_family_names) do
 	for event, event_loc_table in pairs(event_patterns) do
+		localizations[weapon.."_"..event] = localizations[weapon.."_"..event] or {}
 		for loc_id, loc_value in pairs(event_loc_table) do
 			localizations[weapon.."_"..event][loc_id] = family_name.." "..loc_value
 		end
