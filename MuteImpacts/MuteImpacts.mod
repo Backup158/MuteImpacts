@@ -12,6 +12,6 @@ return {
 		"Audio",
 		"SimpleAudio",
 	},
-	version = "1.12.0",
+	version = "1.14.0",
 	packages = {},
 }

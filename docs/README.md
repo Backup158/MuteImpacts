@@ -41,6 +41,12 @@ Most sounds are silenced by default, and can be unsilenced in the Mod Options. S
 - Explosive Reverb [*]
 - Explosive Reverb (Small) [*]
 - Explosive Reverb (Huge) [*]
+# Chain Weapons
+- Each option applies for Assault Chainsword, Heavy Eviscerator, and Assault Chainaxe as applicable
+- Rev Up [*]
+- Sticky [*]
+- Idle [*]
+- Various Swings [*]
 ## NPC UI
 - Entering NPC menu
 - Hadron trait edits

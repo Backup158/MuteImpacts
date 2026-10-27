@@ -67,6 +67,9 @@ local localizations = {
 	mod_option_group_electrocution = {
 		en = "Electrocution",
 	},
+	mod_option_group_chain = {
+		en = "Chain Weapons",
+	},
 	mod_option_group_bomb = {
 		en = "Conventional Explosives",
 	},
@@ -224,6 +227,28 @@ local localizations = {
 		en = "Shock Maul Hit",
 	},
 	-- -------------
+    -- Chain Weapons
+	-- -------------
+	-- Most of these are repeated
+	chain_swing = {
+		en = Localize("loc_weapon_family_chainsword_p1_m1").." Swing",
+	},
+	chain_swing_heavy = {
+		en = Localize("loc_weapon_family_chainsword_p1_m1").." Heavy Swing",
+	},
+	["2h_chain_swing"] = {
+		en = Localize("loc_weapon_family_2h_chainsword_p1_m1").." Swing",
+	},
+	chain_axe_swing = {
+		en = Localize("loc_weapon_family_chainaxe_p1_m1").." Swing - Heavies and "..Localize("loc_weapon_mark_chainaxe_p1_m1").." Lights",
+	},
+	chain_axe_swing_no_rev = {
+		en = Localize("loc_weapon_family_chainaxe_p1_m1").." Swing - "..Localize("loc_weapon_mark_chainaxe_p1_m2").." Lights",
+	},
+	["2h_chain_sweep_heavy_hit"] = {
+		en = Localize("loc_weapon_family_2h_chainsword_p1_m1").." Heavy Sweep Hit",
+	},
+	-- -------------
     -- Explosions
 	-- -------------
 	bomb_frag = {
@@ -299,6 +324,24 @@ local localizations = {
 -- ################
 -- Automatic Localization for Options
 -- ################
+-- Chain
+local chain_weapon_family_names = {
+	chain = Localize("loc_weapon_family_chainsword_p1_m1"),
+	["2h_chain"] = Localize("loc_weapon_family_2h_chainsword_p1_m1"),
+	chain_axe = Localize("loc_weapon_family_chainaxe_p1_m1"),
+}
+local event_patterns = {
+	rev = "Rev Up",
+	sticky = "Revved Sticky",
+	passive = "Idle Purr",
+}
+for weapon, family_name in pairs(chain_weapon_family_names) do
+	for event, event_loc in pairs(event_patterns) do
+		localizations[weapon.."_"..event] = family_name.." "..event_loc
+	end
+end
+
+-- Damage Done
 local localizations_to_reuse = {
 	armor_type = {
 		super_armor = {
