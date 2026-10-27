@@ -237,7 +237,7 @@ local localizations = {
 		en = Localize("loc_weapon_family_chainsword_p1_m1").." Heavy Swing",
 	},
 	["2h_chain_swing"] = {
-		en = Localize("loc_weapon_family_2h_chainsword_p1_m1").." Swing",
+		en = Localize("loc_weapon_family_chainsword_2h_p1_m1").." Swing",
 	},
 	chain_axe_swing = {
 		en = Localize("loc_weapon_family_chainaxe_p1_m1").." Swing - Heavies and "..Localize("loc_weapon_mark_chainaxe_p1_m1").." Lights",
@@ -246,7 +246,7 @@ local localizations = {
 		en = Localize("loc_weapon_family_chainaxe_p1_m1").." Swing - "..Localize("loc_weapon_mark_chainaxe_p1_m2").." Lights",
 	},
 	["2h_chain_sweep_heavy_hit"] = {
-		en = Localize("loc_weapon_family_2h_chainsword_p1_m1").." Heavy Sweep Hit",
+		en = Localize("loc_weapon_family_chainsword_2h_p1_m1").." Heavy Sweep Hit",
 	},
 	-- -------------
     -- Explosions
@@ -327,7 +327,7 @@ local localizations = {
 -- Chain
 local chain_weapon_family_names = {
 	chain = Localize("loc_weapon_family_chainsword_p1_m1"),
-	["2h_chain"] = Localize("loc_weapon_family_2h_chainsword_p1_m1"),
+	["2h_chain"] = Localize("loc_weapon_family_chainsword_2h_p1_m1"),
 	chain_axe = Localize("loc_weapon_family_chainaxe_p1_m1"),
 }
 local event_patterns = {
