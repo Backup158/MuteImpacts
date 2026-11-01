@@ -332,13 +332,13 @@ local chain_weapon_family_names = {
 }
 local event_patterns = {
 	rev = {
-		en = "Rev Up",
+		en = "Rev Up (Engine Start, Not Chain Speedup)",
 	},
 	sticky = {
-		en = "Revved Sticky",
+		en = "Revved Sticky (THIS IS EVIL AND BARELY CHANGES ANYTHING)",
 	},
 	passive = { 
-		en = "Idle Purr",
+		en = "Idle Purr (Subtle)",
 	},
 }
 for weapon, family_name in pairs(chain_weapon_family_names) do
