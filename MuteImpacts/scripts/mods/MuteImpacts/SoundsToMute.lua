@@ -274,6 +274,7 @@ local sounds_to_toggle = {
 	-- --------------------------
     -- Chain Weapons
 	-- --------------------------
+    --[[
     -- Rev up those fryers
     {   internal_id = "chain_rev",
         sound_event = "wwise/events/weapon/play_combat_weapon_chainsword_special_start",
@@ -356,6 +357,7 @@ local sounds_to_toggle = {
         do_not_disable_by_default = true,
         group_name = "mod_option_group_chain",
     },
+    ]]
 	-- --------------------------
     -- Grenade
 	-- --------------------------

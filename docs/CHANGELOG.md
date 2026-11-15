@@ -1,11 +1,6 @@
-# 1.14.0 - 2026-10-27
+# 1.14.0 - 2026-11-16
 ## Added
-- Chain Category
-    - Each option applies for Assault Chainsword, Heavy Eviscerator, and Assault Chainaxe as applicable
-    - Rev Up [*]
-    - Sticky [*]
-    - Idle [*]
-    - Various Swings [*]
+- 
 
 # 1.13.0 - 2026-10-20
 ## Added
