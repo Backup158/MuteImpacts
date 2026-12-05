@@ -1,3 +1,12 @@
+# 1.15.0 - 2026-12-05
+## Added
+- UI Category
+    - Sound for Elite killed [*]
+## Changed
+- Moved sounds to UI category
+    - Psyker Kill Indicators
+    - Misc UI sounds
+
 # 1.14.0 - 2026-12-04
 ## Added
 - Psyker Staff Charging

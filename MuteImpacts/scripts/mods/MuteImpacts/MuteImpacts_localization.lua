@@ -154,12 +154,6 @@ local localizations = {
 	psyker_fgs_special_ready_loop = {
 		en = string_format("%s Special Ready - Passive", Localize("loc_weapon_family_forcesword_2h_p1_m1")),
 	},
-	psyker_death_indicator = {
-		en = "Kill Indicator - Psyker Death (Brain Burst Crunch/Kinetic Flayer)",
-	},
-	psyker_force_kill_indicator = {
-		en = "Kill Indicator - Force Kill 2D (whoosh)",
-	},
 	-- -------------
     -- Skitussy
 	-- -------------
@@ -336,14 +330,23 @@ local localizations = {
 		en = "Coughing from Pox Gas",
 	},
 	-- -------------
-    -- Misc
+    -- UI
 	-- -------------
+	psyker_death_indicator = {
+		en = "Kill Indicator - Psyker Death (Brain Burst Crunch/Kinetic Flayer)",
+	},
+	psyker_force_kill_indicator = {
+		en = "Kill Indicator - Force Kill 2D (whoosh)",
+	},
 	ui_click = {
 		en = "UI Click",
 	},
 	attack_crit_indicator = {
 		en = "Critical Strike Indicator (*wooosh*)",
 	},
+	-- -------------
+    -- Misc
+	-- -------------
 	anything_and_everything = {
 		en = "EVERYTHING!!!!!! (literally all wwise events)",
 	},

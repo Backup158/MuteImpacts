@@ -22,8 +22,6 @@ Most sounds are silenced by default, and can be unsilenced in the Mod Options. S
 - Force Greatsword - Special Ready - Rank 1 (Half) [*]
 - Force Greatsword - Special Ready - Rank 2 (Full) [*]
 - Force Greatsword - Special Ready - Passive [*]
-- Kill Indicator - Psyker Death (Brain Burst Crunch/Kinetic Flayer) [*]
-- Kill Indicator - Force Kill 2D (whoosh) [*]
 ## Skitarii
 - Servo Skull charge up [*]
 - Servo Skull shoot [*]
@@ -75,9 +73,13 @@ Most sounds are silenced by default, and can be unsilenced in the Mod Options. S
 - Damage negated
 - Armored
 - Unarmored [*]
-## Miscellaneous
+## UI
+- Kill Indicator - Psyker Death (Brain Burst Crunch/Kinetic Flayer) [*]
+- Kill Indicator - Force Kill 2D (whoosh) [*]
+- Kill Indicator - Elite [*]
 - UI Click [*]
 - Critical Strike Indicator when attacking [*]
+## Miscellaneous
 - EVERYTHING [*]
 
 Mod options are validated by the mod upon game start and closing the Mod Options menu. There are certain cases when combinations of settings can cause issues, which can be unintuitive to check.

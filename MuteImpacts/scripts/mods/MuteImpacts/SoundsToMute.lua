@@ -143,19 +143,6 @@ local sounds_to_toggle = {
         do_not_disable_by_default = true,
         group_name = "mod_option_group_psyker_misc",
     },
-    -- Death Indicator (Kinetic Flayer)
-	{
-        internal_id = "psyker_death_indicator",
-        sound_event = "wwise/events/weapon/play_indicator_death_psyker$",
-        do_not_disable_by_default = true,
-        group_name = "mod_option_group_psyker_misc",
-    },
-	{
-        internal_id = "psyker_force_kill_indicator",
-        sound_event = "wwise/events/weapon/play_indicator_force_kill_2d$",
-        do_not_disable_by_default = true,
-        group_name = "mod_option_group_psyker_misc",
-    },
 	-- --------------------------
     -- Skitussy
 	-- --------------------------
@@ -647,22 +634,38 @@ local sounds_to_toggle = {
         group_name = "mod_option_group_ranged_hits",
     },
 	-- --------------------------
-    -- Misc
+    -- UI
 	-- --------------------------
+    -- Death Indicator (Kinetic Flayer)
+	{
+        internal_id = "psyker_death_indicator",
+        sound_event = "wwise/events/weapon/play_indicator_death_psyker$",
+        do_not_disable_by_default = true,
+        group_name = "mod_option_group_ui",
+    },
+	{
+        internal_id = "psyker_force_kill_indicator",
+        sound_event = "wwise/events/weapon/play_indicator_force_kill_2d$",
+        do_not_disable_by_default = true,
+        group_name = "mod_option_group_ui",
+    },
     -- UI click
     {
         internal_id = "ui_click",
         sound_event = "wwise/events/ui/play_ui_click$",
         do_not_disable_by_default = true,
-        group_name = "mod_option_group_misc",
+        group_name = "mod_option_group_ui",
     },
     -- Crit Indicator
     {
         internal_id = "attack_crit_indicator",
         sound_event = "wwise/events/weapon/play_indicator_crit",
         do_not_disable_by_default = true,
-        group_name = "mod_option_group_misc",
+        group_name = "mod_option_group_ui",
     },
+	-- --------------------------
+    -- Misc
+	-- --------------------------
     -- EVERYTHING
     {
         internal_id = "anything_and_everything",
