@@ -85,6 +85,9 @@ local localizations = {
 	mod_option_group_ranged_hits = {
 		en = "Ranged Hits",
 	},
+	mod_option_group_ui = {
+		en = "UI",
+	},
 	mod_option_group_misc = {
 		en = "Miscellaneous",
 	},
@@ -336,7 +339,13 @@ local localizations = {
 		en = "Kill Indicator - Psyker Death (Brain Burst Crunch/Kinetic Flayer)",
 	},
 	psyker_force_kill_indicator = {
-		en = "Kill Indicator - Force Kill 2D (whoosh)",
+		en = "Kill Indicator - Force Kill 2D (*whoosh*)",
+	},
+	kill_indicator_elite = {
+		en = "Kill Indicator - Elite (*fromp*)",
+	},
+	kill_indicator_special = {
+		en = "Kill Indicator - Specialist (*fromp*)",
 	},
 	ui_click = {
 		en = "UI Click",

@@ -1,7 +1,8 @@
 # 1.15.0 - 2026-12-05
 ## Added
 - UI Category
-    - Sound for Elite killed [*]
+    - Elite killed [*]
+    - Specialist killed [*]
 ## Changed
 - Moved sounds to UI category
     - Psyker Kill Indicators

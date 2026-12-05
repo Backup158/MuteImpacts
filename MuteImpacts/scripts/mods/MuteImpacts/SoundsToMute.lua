@@ -636,7 +636,8 @@ local sounds_to_toggle = {
 	-- --------------------------
     -- UI
 	-- --------------------------
-    -- Death Indicator (Kinetic Flayer)
+    -- Death Indicator 
+    --      Psyker (Brain Burst)
 	{
         internal_id = "psyker_death_indicator",
         sound_event = "wwise/events/weapon/play_indicator_death_psyker$",
@@ -646,6 +647,19 @@ local sounds_to_toggle = {
 	{
         internal_id = "psyker_force_kill_indicator",
         sound_event = "wwise/events/weapon/play_indicator_force_kill_2d$",
+        do_not_disable_by_default = true,
+        group_name = "mod_option_group_ui",
+    },
+    --      Enemy Type
+	{
+        internal_id = "kill_indicator_elite",
+        sound_event = "wwise/events/player/play_elite_killed",
+        do_not_disable_by_default = true,
+        group_name = "mod_option_group_ui",
+    },
+	{
+        internal_id = "kill_indicator_special",
+        sound_event = "wwise/events/player/play_special_killed",
         do_not_disable_by_default = true,
         group_name = "mod_option_group_ui",
     },

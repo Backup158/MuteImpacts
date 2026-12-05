@@ -77,6 +77,7 @@ Most sounds are silenced by default, and can be unsilenced in the Mod Options. S
 - Kill Indicator - Psyker Death (Brain Burst Crunch/Kinetic Flayer) [*]
 - Kill Indicator - Force Kill 2D (whoosh) [*]
 - Kill Indicator - Elite [*]
+- Kill Indicator - Specialist [*]
 - UI Click [*]
 - Critical Strike Indicator when attacking [*]
 ## Miscellaneous
