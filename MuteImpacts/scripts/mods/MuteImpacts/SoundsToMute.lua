@@ -69,6 +69,37 @@ local sounds_to_toggle = {
         do_not_disable_by_default = true,
         group_name = "mod_option_group_psyker_staff",
     },
+    -- Secondary Chargeup
+    --      Generic (Voidblast/Trauma)
+	{
+        internal_id = "forcestaff_secondary_fire_charge_loop_p1",
+        sound_event = "wwise/events/weapon/play_force_staff_charge_loop$",
+        do_not_disable_by_default = true,
+        group_name = "mod_option_group_psyker_staff",
+    },
+    --      Purgatus
+    --          play and stop
+	{
+        internal_id = "forcestaff_secondary_fire_charge_loop_p2",
+        sound_event = "wwise/events/weapon/.*_forcestaff_warp_fire_charge_loop",
+        do_not_disable_by_default = true,
+        group_name = "mod_option_group_psyker_staff",
+    },
+    --      Electrokinetic (Shared with lightning)
+    --          play and stop
+	{
+        internal_id = "forcestaff_secondary_fire_charge_loop_p3",
+        sound_event = "wwise/events/weapon/.*_psyker_chain_lightning_charge",
+        do_not_disable_by_default = true,
+        group_name = "mod_option_group_psyker_staff",
+    },
+    --      Voidstrike
+	{
+        internal_id = "forcestaff_secondary_fire_charge_loop_p4",
+        sound_event = "wwise/events/weapon/.*_forcestaff_p4_charge_loop",
+        do_not_disable_by_default = true,
+        group_name = "mod_option_group_psyker_staff",
+    },
 	-- -------------
     -- Other
 	-- -------------
@@ -91,6 +122,38 @@ local sounds_to_toggle = {
         internal_id = "psyker_smite_charge",
         sound_event = "wwise/events/weapon/play_psyker_smite_charge",
         -- do_not_disable_by_default = true,
+        group_name = "mod_option_group_psyker_misc",
+    },
+    -- Force Greatsword Special Ready
+	{
+        internal_id = "psyker_fgs_special_ready_1",
+        sound_event = "wwise/events/weapon/play_force_sword_2h_special_charge_ready_rank_1",
+        do_not_disable_by_default = true,
+        group_name = "mod_option_group_psyker_misc",
+    },
+	{
+        internal_id = "psyker_fgs_special_ready_2",
+        sound_event = "wwise/events/weapon/play_force_sword_2h_special_charge_ready_rank_2",
+        do_not_disable_by_default = true,
+        group_name = "mod_option_group_psyker_misc",
+    },
+	{
+        internal_id = "psyker_fgs_special_ready_loop",
+        sound_event = "wwise/events/weapon/.*_2h_forcesword_special_charge_ready_loop",
+        do_not_disable_by_default = true,
+        group_name = "mod_option_group_psyker_misc",
+    },
+    -- Death Indicator (Kinetic Flayer)
+	{
+        internal_id = "psyker_death_indicator",
+        sound_event = "wwise/events/weapon/play_indicator_death_psyker$",
+        do_not_disable_by_default = true,
+        group_name = "mod_option_group_psyker_misc",
+    },
+	{
+        internal_id = "psyker_force_kill_indicator",
+        sound_event = "wwise/events/weapon/play_indicator_force_kill_2d$",
+        do_not_disable_by_default = true,
         group_name = "mod_option_group_psyker_misc",
     },
 	-- --------------------------

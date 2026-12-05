@@ -11,10 +11,19 @@ Most sounds are silenced by default, and can be unsilenced in the Mod Options. S
 - Inferno Staff shared burn [*]
 - Inferno Staff left click stop [*]
 - Inferno Staff right click additional [*]
+- Secondary Fire Charge - Voidblast/Trauma [*]
+- Secondary Fire Charge - Inferno [*]
+- Secondary Fire Charge - Electrokinetic (Shared with other Psyker electrics) [*]
+- Secondary Fire Charge - Voidstrike [*]
 ## Psyker (Other)
 - Warp Peril - Warning (50%) [*]
 - Warp Peril - Critical (97%) [*]
 - Force Sword Block and Brain Burst buzzing
+- Force Greatsword - Special Ready - Rank 1 (Half) [*]
+- Force Greatsword - Special Ready - Rank 2 (Full) [*]
+- Force Greatsword - Special Ready - Passive [*]
+- Kill Indicator - Psyker Death (Brain Burst Crunch/Kinetic Flayer) [*]
+- Kill Indicator - Force Kill 2D (whoosh) [*]
 ## Skitarii
 - Servo Skull charge up [*]
 - Servo Skull shoot [*]

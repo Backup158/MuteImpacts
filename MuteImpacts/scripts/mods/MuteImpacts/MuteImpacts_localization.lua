@@ -120,6 +120,19 @@ local localizations = {
 	forcestaff_flames_secondary_fire = {
 		en = string_format("%s Secondary Fire Additional", Localize("loc_weapon_family_forcestaff_p2_m1")),
 	},
+	-- Secondary Fire Chargeup
+	forcestaff_secondary_fire_charge_loop_p1 = {
+		en = string_format("Secondary Fire Chargeup - %s", Localize("loc_weapon_family_forcestaff_p1_m1")),
+	},
+	forcestaff_secondary_fire_charge_loop_p2 = {
+		en = string_format("Secondary Fire Chargeup - %s", Localize("loc_weapon_family_forcestaff_p2_m1")),
+	},
+	forcestaff_secondary_fire_charge_loop_p3 = {
+		en = string_format("Secondary Fire Chargeup (and Other Psyker Electrocution) - %s", Localize("loc_weapon_family_forcestaff_p3_m1")),
+	},
+	forcestaff_secondary_fire_charge_loop_p4 = {
+		en = string_format("Secondary Fire Chargeup - %s", Localize("loc_weapon_family_forcestaff_p4_m1")),
+	},
 	-- -------
 	-- Psyker - Other
 	-- -------
@@ -131,6 +144,21 @@ local localizations = {
 	},
 	psyker_smite_charge = {
 		en = "Force Sword Block and Brain Burst (*whrrrrsttttzzz* not *wubwub*)",
+	},
+	psyker_fgs_special_ready_1 = {
+		en = string_format("%s Special Ready - Rank 1 (Half)", Localize("loc_weapon_family_forcesword_2h_p1_m1")),
+	},
+	psyker_fgs_special_ready_2 = {
+		en = string_format("%s Special Ready - Rank 2 (Full)", Localize("loc_weapon_family_forcesword_2h_p1_m1")),
+	},
+	psyker_fgs_special_ready_loop = {
+		en = string_format("%s Special Ready - Passive", Localize("loc_weapon_family_forcesword_2h_p1_m1")),
+	},
+	psyker_death_indicator = {
+		en = "Kill Indicator - Psyker Death (Brain Burst Crunch/Kinetic Flayer)",
+	},
+	psyker_force_kill_indicator = {
+		en = "Kill Indicator - Force Kill 2D (whoosh)",
 	},
 	-- -------------
     -- Skitussy

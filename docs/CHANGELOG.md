@@ -1,6 +1,17 @@
-# 1.14.0 - 2026-11-16
+# 1.14.0 - 2026-12-04
 ## Added
-- 
+- Psyker Staff Charging
+    - Voidblast/Trauma [*]
+    - Inferno [*]
+    - Electrokinetic (Shared with other Psyker electric effects) [*]
+    - Voidstrike [*]
+- Force Greatsword Ready
+    - Half Charge [*]
+    - Full Charge [*]
+    - Loop [*]
+- Psyker Kill Indicators
+    - Psyker Death [*]
+    - Force 2D [*]
 
 # 1.13.0 - 2026-10-20
 ## Added
