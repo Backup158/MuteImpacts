@@ -195,6 +195,21 @@ local sounds_to_toggle = {
         group_name = "mod_option_group_skitussy",
     },
 	-- --------------------------
+    -- Sister Novitiate
+	-- --------------------------
+	{
+        internal_id = "dauntless_mace_hit_taco_bell",
+        sound_event = "wwise/events/weapon/play_melee_hits_blunt_dauntless_mace_fire_hit",
+        do_not_disable_by_default = true,
+        group_name = "mod_option_group_leyley",
+    },
+	{
+        internal_id = "dauntless_mace_hit_taco_bell_heavy",
+        sound_event = "wwise/events/weapon/play_melee_hits_blunt_dauntless_mace_fire_heavy_hit",
+        do_not_disable_by_default = true,
+        group_name = "mod_option_group_leyley",
+    },
+	-- --------------------------
     -- Dog
 	-- --------------------------
 	{
@@ -505,6 +520,7 @@ local sounds_to_toggle = {
     -- -------------
     -- Against Armor
     -- -------------
+    -- Why is my internal ID so different from the game? Because I felt like it I guess and I'm dumb
 	{
         internal_id = "melee_hits_super_armor_no_damage_melee_slashing",
         sound_event = "wwise/events/weapon/play_hit_indicator_melee_slashing_super_armor_no_damage",
@@ -521,6 +537,11 @@ local sounds_to_toggle = {
         group_name = "mod_option_group_melee_hits",
     },
     {
+        internal_id = "melee_hits_resilient_blunt",
+        sound_event = "wwise/events/weapon/melee_hits_blunt_resilient", -- for some reason these have no play_
+        group_name = "mod_option_group_melee_hits",
+    },
+    {
         internal_id = "melee_hits_shield_blunt",
         sound_event = "wwise/events/weapon/melee_hits_blunt_shield", -- for some reason these have no play_
         group_name = "mod_option_group_melee_hits",
@@ -533,6 +554,11 @@ local sounds_to_toggle = {
     {
         internal_id = "melee_hits_no_damage_sword",
         sound_event = "wwise/events/weapon/melee_hits_sword_no_damage", -- for some reason these have no play_
+        group_name = "mod_option_group_melee_hits",
+    },
+    {
+        internal_id = "melee_hits_resilient_sword",
+        sound_event = "wwise/events/weapon/melee_hits_sword_resilient", -- for some reason these have no play_
         group_name = "mod_option_group_melee_hits",
     },
     {
@@ -554,6 +580,12 @@ local sounds_to_toggle = {
     {
         internal_id = "melee_hits_armor_knife",
         sound_event = "wwise/events/weapon/play_melee_hits_knife_armor",
+        group_name = "mod_option_group_melee_hits",
+    },
+    -- Knife has melee_hits_knife_resilient and melee_hits_knife_heavy_resilient
+    {
+        internal_id = "melee_hits_resilient_knife",
+        sound_event = "wwise/events/weapon/melee_hits_knife.*_resilient", -- for some reason these have no play_
         group_name = "mod_option_group_melee_hits",
     },
     -- -------------

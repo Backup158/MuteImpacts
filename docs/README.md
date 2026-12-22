@@ -22,13 +22,16 @@ Most sounds are silenced by default, and can be unsilenced in the Mod Options. S
 - Force Greatsword - Special Ready - Rank 1 (Half) [*]
 - Force Greatsword - Special Ready - Rank 2 (Full) [*]
 - Force Greatsword - Special Ready - Passive [*]
-## Skitarii
+## Skitarius Alpha Primus
 - Servo Skull charge up [*]
 - Servo Skull shoot [*]
 - Ability Discharge bzzt [*]
 - Voltaic Emitter buzzing after using 2+ charges (Start and stop) [*]
 - Integrated Refraction Emitter (Start) [*]
 - Integrated Refraction Emitter (Stop) [*]
+## Sister Novitiate
+- Mace of the Righteous - Loaded Special Hit [*]
+- Mace of the Righteous - Loaded Special Heavy Hit [*]
 ## Nearby Ranged Shots
 - Nearby Lasgun Shot Crack (Player)
 - Nearby Lasgun Shot Crack (Enemy Shooters)
@@ -65,7 +68,7 @@ Most sounds are silenced by default, and can be unsilenced in the Mod Options. S
 ## Melee Hits
 - Doing no damage against Carapace
 - Hitting a Bulwark Shield
-- Hitting Carapace or Flak with various weapon types
+- Hitting Carapace, Flak, or Rotten Armor with various weapon types
 - Reduced damage with axe hits (Axes and Shovels)
 - Axe light attacks [*]
 - Axe heavy attacks [*]

@@ -58,6 +58,9 @@ local localizations = {
 	mod_option_group_skitussy = {
 		en = Localize("loc_class_cryptic_name"),
 	},
+	mod_option_group_leyley = {
+		en = Localize("loc_class_dauntless_name"),
+	},
 	mod_option_group_dog = {
 		en = "Hounds",
 	},
@@ -180,6 +183,15 @@ local localizations = {
 	},
 	skitussy_bubble_wrap_stop = {
 		en = string_format("%s - Stop/End", Localize("loc_talent_cryptic_grenade_ability_force_field")),
+	},
+	-- -------------
+	-- Sisters Novitiate
+	-- -------------
+	dauntless_mace_hit_taco_bell = {
+		en = string_format("%s - Hit Flaming Bong", Localize("loc_weapon_family_maul_2h_p1_m1")),
+	},
+	dauntless_mace_hit_taco_bell_heavy = {
+		en = string_format("%s - Heavy Hit Flaming Bong", Localize("loc_weapon_family_maul_2h_p1_m1")),
 	},
 	-- -------------
     -- Hound
@@ -409,6 +421,9 @@ local localizations_to_reuse = {
 		},
 		res = {
 			en = "Damage Reduced",
+		},
+		resilient = {
+			en = "Rotten Armor",
 		},
 		unarmor = {
 			en = "Unarmored Hit",

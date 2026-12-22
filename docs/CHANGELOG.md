@@ -1,3 +1,11 @@
+# 1.16.0 - 2026-12-22
+## Added
+- Sister Novitiate Category
+    - Mace of the Righteousness fire bong (options for light and heavy) [*]
+- Melee Impact
+    - Rotten Armor for blunt, sword, and knife
+    - Rotten Armor is `disgustingly_resilient`
+
 # 1.15.0 - 2026-12-05
 ## Added
 - UI Category
